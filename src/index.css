@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: subtle background glow for a modern crypto aesthetic. */
+body {
+  background: radial-gradient(circle at top, #1f1146 0%, #09090b 40%);
+}
